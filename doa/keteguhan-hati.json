@@ -1,0 +1,18 @@
+{
+  "item_id": "doa-keteguhan-hati",
+  "title": "Doa Keteguhan Hati",
+  "subtitle": "Ali Imran 3:8",
+  "group": "Doa Al-Qur’an",
+  "order": 2,
+  "content": [
+    {
+      "item_id": "doa-keteguhan-hati-1",
+      "order": 1,
+      "type": "text",
+      "arabic": [
+        "رَبَّنَا لَا تُزِغْ قُلُوْبَنَا بَعْدَ اِذْ هَدَيْتَنَا وَهَبْ لَنَا مِنْ لَّدُنْكَ رَحْمَةً ۚ اِنَّكَ اَنْتَ الْوَهَّابُ"
+      ],
+      "translation_id": "Wahai Tuhan kami, janganlah Engkau palingkan hati kami setelah Engkau memberi kami petunjuk. Anugerahkanlah rahmat dari sisi-Mu; sungguh Engkaulah Maha Pemberi."
+    }
+  ]
+}

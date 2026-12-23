@@ -1,0 +1,17 @@
+{
+  "item_id": "hamdalah",
+  "title": "Hamdalah",
+  "group": "Zikir Singkat",
+  "order": 2,
+  "content": [
+    {
+      "item_id": "hamdalah-1",
+      "order": 1,
+      "type": "text",
+      "arabic": [
+        "اَلْحَمْدُ لِلّٰهِ رَبِّ الْعَالَمِيْنَ"
+      ],
+      "translation_id": "Segala puji bagi Allah, Tuhan seluruh alam."
+    }
+  ]
+}

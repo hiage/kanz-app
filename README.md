@@ -7,3 +7,7 @@ Every item needs a unique `item_id`, a `title`, and a nonempty `content` list. E
 For example, copy [`syair/data.json`](syair/data.json) to `syair/new-title.json`, then change its IDs, title, Arabic, and translation. Keep IDs stable after publishing so bookmarks continue to point to the same reading. You do not need to edit a manifest to add a file.
 
 The sample prayer is from [Al-Baqarah 2:201](https://quran.muhammadiyah.or.id/al-baqarah/201).
+
+## More examples
+
+Each folder now has three independent readings. `sholawat/ya-rabbi-sholli.json` demonstrates two content blocks in one reading; `other/istighfar.json` demonstrates the optional `latin` field. The two additional prayers are from [Ali Imran 3:8](https://quran.muhammadiyah.or.id/ali-imran/8) and [Al-Baqarah 2:286](https://quran.muhammadiyah.or.id/al-baqarah/286). Edit or remove one file without rewriting the other readings in its folder.

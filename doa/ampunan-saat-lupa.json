@@ -1,0 +1,18 @@
+{
+  "item_id": "doa-ampunan-saat-lupa",
+  "title": "Doa Saat Lupa atau Keliru",
+  "subtitle": "Al-Baqarah 2:286",
+  "group": "Doa Al-Qur’an",
+  "order": 3,
+  "content": [
+    {
+      "item_id": "doa-ampunan-saat-lupa-1",
+      "order": 1,
+      "type": "text",
+      "arabic": [
+        "رَبَّنَا لَا تُؤَاخِذْنَآ اِنْ نَّسِيْنَآ اَوْ اَخْطَأْنَا"
+      ],
+      "translation_id": "Wahai Tuhan kami, janganlah Engkau hukum kami jika kami lupa atau keliru."
+    }
+  ]
+}

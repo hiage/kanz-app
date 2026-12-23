@@ -1,0 +1,18 @@
+{
+  "item_id": "burdah-hajat",
+  "title": "Burdah: Permohonan",
+  "group": "Syair",
+  "order": 2,
+  "content": [
+    {
+      "item_id": "burdah-hajat-1",
+      "order": 1,
+      "type": "text",
+      "arabic": [
+        "يَا رَبِّ بالْمُصْطَفٰى بَلِّغْ مَقَاصِدَنَا",
+        "وَاغْفِرْ لَنَا ذَنْبَنَا يَا وَاسِعَ الْكَرَمِ"
+      ],
+      "translation_id": "Wahai Tuhanku, melalui Nabi pilihan-Mu, kabulkanlah tujuan kami dan ampunilah dosa kami, wahai Yang Mahaluas kemurahan-Nya."
+    }
+  ]
+}

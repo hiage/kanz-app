@@ -1,0 +1,18 @@
+{
+  "item_id": "istighfar",
+  "title": "Istighfar",
+  "group": "Zikir Singkat",
+  "order": 3,
+  "content": [
+    {
+      "item_id": "istighfar-1",
+      "order": 1,
+      "type": "text",
+      "arabic": [
+        "اَسْتَغْفِرُ اللّٰهَ"
+      ],
+      "translation_id": "Aku memohon ampun kepada Allah.",
+      "latin": "Astaghfirullāh"
+    }
+  ]
+}

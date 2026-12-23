@@ -1,0 +1,18 @@
+{
+  "item_id": "sholawat-petunjuk",
+  "title": "Sholawat dan Petunjuk",
+  "group": "Sholawat",
+  "order": 3,
+  "content": [
+    {
+      "item_id": "sholawat-petunjuk-1",
+      "order": 1,
+      "type": "text",
+      "arabic": [
+        "يَارَبِّ صَلِّ عَلٰى مُحَمَّدْ",
+        "وَاسْلُكْ بِنَا رَبِّ خَيْرَ مَهْيَعْ"
+      ],
+      "translation_id": "Wahai Tuhanku, limpahkanlah shalawat kepada Muhammad dan tuntunlah kami menuju jalan terbaik."
+    }
+  ]
+}

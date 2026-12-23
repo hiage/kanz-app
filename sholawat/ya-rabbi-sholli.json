@@ -1,0 +1,28 @@
+{
+  "item_id": "ya-rabbi-sholli",
+  "title": "Yā Rabbi Sholli",
+  "group": "Sholawat",
+  "order": 2,
+  "content": [
+    {
+      "item_id": "ya-rabbi-sholli-1",
+      "order": 1,
+      "type": "text",
+      "arabic": [
+        "يَارَبِّ صَلِّ عَلٰى مُحَمَّدْ",
+        "يَارَبِّ صَلِّ عَلَيْهِ وَسَلِّمْ"
+      ],
+      "translation_id": "Wahai Tuhanku, limpahkanlah shalawat dan salam kepada Muhammad."
+    },
+    {
+      "item_id": "ya-rabbi-sholli-2",
+      "order": 2,
+      "type": "text",
+      "arabic": [
+        "يَارَبِّ صَلِّ عَلٰى مُحَمَّدْ",
+        "حَبِيْبِكَ الشَّافِعِ الْمُشَفَّعْ"
+      ],
+      "translation_id": "Wahai Tuhanku, limpahkanlah shalawat kepada Muhammad, kekasih-Mu yang diberi syafaat."
+    }
+  ]
+}

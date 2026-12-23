@@ -1,0 +1,18 @@
+{
+  "item_id": "nasab-mulia",
+  "title": "Nasab yang Mulia",
+  "group": "Syair",
+  "order": 3,
+  "content": [
+    {
+      "item_id": "nasab-mulia-1",
+      "order": 1,
+      "type": "text",
+      "arabic": [
+        "نَسَبٌ تَحْسِبُ الْعُلَا بِحُلَاهُ",
+        "قَلَّدَتْهَا نُجُوْمَهَا الْجَوْزَاءُ"
+      ],
+      "translation_id": "Nasabnya begitu mulia; bintang-bintang seakan menjadi perhiasannya."
+    }
+  ]
+}
