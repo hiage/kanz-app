@@ -1,0 +1,17 @@
+{
+  "item_id": "basmalah",
+  "title": "Basmalah",
+  "group": "Bacaan Lainnya",
+  "order": 1,
+  "content": [
+    {
+      "item_id": "basmalah-1",
+      "order": 1,
+      "type": "text",
+      "arabic": [
+        "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ"
+      ],
+      "translation_id": "Dengan nama Allah Yang Maha Pengasih, Maha Penyayang."
+    }
+  ]
+}

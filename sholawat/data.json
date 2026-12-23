@@ -1,0 +1,17 @@
+{
+  "item_id": "sholawat-nabi",
+  "title": "Sholawat Nabi",
+  "group": "Sholawat",
+  "order": 1,
+  "content": [
+    {
+      "item_id": "sholawat-nabi-1",
+      "order": 1,
+      "type": "text",
+      "arabic": [
+        "اللّٰهُمَّ صَلِّ وَسَلِّمْ وَبَارِكْ عَلَيْهِ"
+      ],
+      "translation_id": "Ya Allah, limpahkanlah rahmat, keselamatan, dan keberkahan kepadanya."
+    }
+  ]
+}

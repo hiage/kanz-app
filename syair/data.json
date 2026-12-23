@@ -1,0 +1,18 @@
+{
+  "item_id": "burdah-pembuka",
+  "title": "Pembuka Burdah",
+  "group": "Syair",
+  "order": 1,
+  "content": [
+    {
+      "item_id": "burdah-pembuka-1",
+      "order": 1,
+      "type": "text",
+      "arabic": [
+        "مَوْلَايَ صَلِّ وَسَلِّمْ دَائِمًا اَبَدًا",
+        "عَلٰى حَبِيْبِكَ خَيْرِ الْخَلْقِ كًلِّهِمِ"
+      ],
+      "translation_id": "Wahai Tuhanku, limpahkanlah shalawat dan salam selamanya kepada kekasih-Mu, sebaik-baik seluruh makhluk."
+    }
+  ]
+}
